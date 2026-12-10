@@ -6,7 +6,7 @@
 
 </div>
 
-Code and model release for *Folding Language Models into Themselves*.
+Code and model release for *Folding Language Models into Themselves*, an exploration of looped language model architectures.
 
 <p align="center">
   <img src="assets/overview.png" width="95%" alt="Overview of Concertina">
